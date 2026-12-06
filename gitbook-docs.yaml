@@ -1,10 +1,11 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
 site:
-  title: Emergency Plumbing Cost Handbook
+  title: "Emergency Plumbing Cost Handbook"
   structure:
     - type: space
       key: space-handbook
-      title: Emergency Plumbing
+      title: "Emergency Plumbing"
       path: handbook
       default: true
       content:
